@@ -1,0 +1,14 @@
+{
+  "name": "year-diff",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Your year on GitHub as a diff against the year before",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "build": "node tools/build.mjs",
+    "dev": "node tools/build.mjs && node tools/serve.mjs"
+  }
+}
